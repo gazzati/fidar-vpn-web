@@ -1,0 +1,7 @@
+services:
+  fidar-vpn-web:
+    image: gazzati/fidar-vpn-web:local
+    build: .
+    ports:
+      - "3005:3005"
+    restart: unless-stopped

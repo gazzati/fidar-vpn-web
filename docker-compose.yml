@@ -1,0 +1,9 @@
+services:
+  fidar-vpn-web:
+    image: gazzati/fidar-vpn-web:latest
+    build: .
+    ports:
+      - "3005:3005"
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

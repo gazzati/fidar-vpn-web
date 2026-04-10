@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --background: #1a1a1a;
+  --background-soft: #222222;
+  --foreground: #f5f1ea;
+  --muted: #c6bfb4;
+  --line: rgba(245, 241, 234, 0.12);
+  --accent: #f0ab00;
+  --accent-soft: #ffd36a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-soft: var(--background-soft);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(240, 171, 0, 0.16), transparent 26%),
+    linear-gradient(180deg, #242424 0%, #171717 56%, #101010 100%);
+  color: var(--foreground);
+  font-family: "Avenir Next", "Manrope", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.grain {
+  background-image:
+    linear-gradient(rgba(245, 241, 234, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 241, 234, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 90%);
+}
+
+.hero-reveal {
+  animation: hero-rise 700ms ease-out both;
+}
+
+.hero-delay {
+  animation: hero-rise 900ms ease-out both;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
