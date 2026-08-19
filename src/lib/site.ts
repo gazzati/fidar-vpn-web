@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Fidar VPN",
-  domain: "https://fidar-vpn.ru",
+  domain: "https://fidar-y.com",
   telegramHandle: "@fidar_vpn_bot",
   telegramUrl: "https://t.me/fidar_vpn_bot",
   description:

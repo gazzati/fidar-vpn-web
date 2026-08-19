@@ -15,7 +15,7 @@ export default function Footer() {
             {siteConfig.telegramHandle}
           </a>
           <a href={siteConfig.domain} className="transition hover:text-white">
-            fidar-vpn.ru
+            {siteConfig.domain.replace("https://", "")}
           </a>
         </div>
       </div>

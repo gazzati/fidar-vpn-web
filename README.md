@@ -1,6 +1,6 @@
 # fidar-vpn-web
 
-Минимальный landing page для `fidar-vpn.ru`.
+Минимальный landing page для `fidar-y.com`.
 
 ## Stack
 - Next.js 16
