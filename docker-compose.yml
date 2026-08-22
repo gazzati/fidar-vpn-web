@@ -1,7 +1,6 @@
 services:
   fidar-vpn-web:
-    image: gazzati/fidar-vpn-web:latest
-    build: .
+    image: gazzati/fidar-vpn-web:${IMAGE_TAG:-latest}
     ports:
       - "3005:3005"
     restart: unless-stopped
