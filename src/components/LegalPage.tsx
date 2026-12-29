@@ -21,11 +21,11 @@ export default function LegalPage({
   sections: LegalSection[];
 }) {
   return (
-    <article className="mx-auto max-w-4xl px-0 pb-20 pt-8">
+    <article className="mx-auto max-w-4xl px-5 pb-20 pt-8 sm:px-6 lg:px-8">
       <Link href="/" className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-white">
         <ArrowLeft className="h-4 w-4" /> На главную
       </Link>
-      <header className="legal-header mt-10 rounded-[2rem] p-7 sm:p-10">
+      <header className="legal-header legal-header-edge mt-10 rounded-[2rem] p-7 sm:p-10">
         <p className="section-kicker">Fid VPN</p>
         <h1 className="mt-4 text-4xl font-semibold tracking-tight text-white sm:text-5xl">{title}</h1>
         <p className="mt-5 max-w-2xl text-lg leading-8 text-white/65">{intro}</p>
