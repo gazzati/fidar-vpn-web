@@ -82,21 +82,22 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div className="hero-delay relative z-10">
-              <div className="hero-image-glow absolute -inset-8 rounded-[3rem] blur-3xl" />
-              <div className="relative overflow-hidden rounded-[2rem] border border-white/12 bg-[#17110a] shadow-[0_40px_100px_rgba(0,0,0,0.5)]">
+            <div className="hero-delay relative z-10 mx-auto w-full max-w-[34rem]">
+              <div className="hero-orbit absolute -inset-10 rounded-full" />
+              <div className="hero-orbit hero-orbit-secondary absolute -inset-3 rounded-full" />
+              <div className="hero-logo-frame relative mx-auto aspect-square max-w-[30rem] overflow-hidden rounded-[2.8rem] border border-[#f0ab00]/35 bg-[#080706] shadow-[0_40px_100px_rgba(0,0,0,0.6)]">
                 <Image
-                  src="/image.jpg"
-                  alt="Fid VPN — надёжный и приватный интернет"
-                  width={1672}
-                  height={941}
+                  src="/logo.jpg"
+                  alt="Логотип Fid VPN"
+                  width={1254}
+                  height={1254}
                   priority
-                  className="h-auto w-full object-cover"
+                  className="h-full w-full object-cover"
                 />
               </div>
-              <div className="absolute -bottom-5 -left-5 hidden items-center gap-3 rounded-2xl border border-white/10 bg-[#21180d]/90 px-4 py-3 shadow-2xl backdrop-blur-md sm:flex">
-                <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#f0ab00] text-black"><Check className="h-5 w-5" /></div>
-                <div><p className="text-sm font-medium text-white">Подключение в боте</p><p className="text-xs text-white/50">iOS · Android · Desktop · TV</p></div>
+              <div className="hero-badge absolute -bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-3 whitespace-nowrap rounded-full border border-[#f0ab00]/25 bg-[#21180d]/95 px-5 py-3 shadow-2xl backdrop-blur-md">
+                <div className="flex h-8 w-8 items-center justify-center rounded-full bg-[#f0ab00] text-black"><Check className="h-4 w-4" /></div>
+                <span className="text-sm font-medium text-white">VPN через Telegram</span>
               </div>
             </div>
           </div>
@@ -150,9 +151,8 @@ export default function HomePage() {
               {platforms.map((platform) => <span key={platform} className="platform-pill">{platform}</span>)}
             </div>
           </div>
-          <div className="relative mx-auto w-full max-w-sm">
-            <div className="absolute inset-0 rounded-full bg-[#f0ab00]/15 blur-3xl" />
-            <Image src="/logo.jpg" alt="Fid VPN" width={1280} height={1280} className="relative rounded-[2.5rem] border border-white/10 shadow-[0_30px_90px_rgba(0,0,0,0.45)]" />
+          <div className="relative mx-auto w-full max-w-lg overflow-hidden rounded-[2rem] border border-white/10 shadow-[0_30px_90px_rgba(0,0,0,0.45)]">
+            <Image src="/image.jpg" alt="Fid VPN — надёжный и приватный интернет" width={1672} height={941} className="h-auto w-full object-cover" />
           </div>
         </div>
       </section>

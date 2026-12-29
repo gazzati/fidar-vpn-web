@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer className="border-t border-white/8 bg-[#111111]">
       <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-8 text-sm text-white/56 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
-        <p>© 2026 {siteConfig.name}. Простой доступ через Telegram-бот.</p>
+        <p>© 2026 Fid. Простой доступ через Telegram-бот.</p>
         <div className="flex flex-wrap items-center gap-4">
           <a
             href={siteConfig.telegramUrl}

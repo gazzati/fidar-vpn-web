@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/image.jpg",
-        width: 1280,
-        height: 1280,
+        width: 1672,
+        height: 941,
         alt: `${siteConfig.name} — надёжный и приватный интернет`,
       },
     ],
