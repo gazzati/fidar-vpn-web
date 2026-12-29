@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #1a1a1a;
-  --background-soft: #222222;
+  --background: #0c0a08;
+  --background-soft: #17120d;
   --foreground: #f5f1ea;
   --muted: #c6bfb4;
   --line: rgba(245, 241, 234, 0.12);
@@ -27,8 +27,8 @@ html {
 body {
   min-height: 100vh;
   background:
-    radial-gradient(circle at top, rgba(240, 171, 0, 0.16), transparent 26%),
-    linear-gradient(180deg, #242424 0%, #171717 56%, #101010 100%);
+    radial-gradient(circle at 70% -10%, rgba(240, 171, 0, 0.13), transparent 28%),
+    linear-gradient(180deg, #120e09 0%, #0c0a08 55%, #090807 100%);
   color: var(--foreground);
   font-family: "Avenir Next", "Manrope", "Segoe UI", sans-serif;
 }
@@ -47,6 +47,85 @@ a {
     linear-gradient(90deg, rgba(245, 241, 234, 0.03) 1px, transparent 1px);
   background-size: 40px 40px;
   mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 90%);
+}
+
+.hero {
+  background: linear-gradient(180deg, rgba(255, 171, 0, 0.04), transparent 55%);
+}
+
+.hero-grid {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(180deg, black, transparent 82%);
+}
+
+.hero-image-glow {
+  background: rgba(240, 171, 0, 0.18);
+}
+
+.section-kicker {
+  color: rgba(255, 217, 120, 0.76);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.benefit-card {
+  min-height: 285px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.035);
+  padding: 1.5rem;
+  transition: border-color 180ms ease, background 180ms ease, transform 180ms ease;
+}
+
+.benefit-card:hover {
+  border-color: rgba(240, 171, 0, 0.35);
+  background: rgba(240, 171, 0, 0.06);
+  transform: translateY(-3px);
+}
+
+.step-row {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  padding: 1.35rem 0;
+}
+
+.step-row:first-child { padding-top: 0; }
+.step-row:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.step-number {
+  color: #f0ab00;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding-top: 0.2rem;
+}
+
+.platform-pill {
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.7);
+  padding: 0.6rem 0.9rem;
+  font-size: 0.875rem;
+}
+
+.cta-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  border-radius: 2rem;
+  background: linear-gradient(110deg, #a96700 0%, #e59600 48%, #f0ab00 100%);
+  padding: 2.5rem;
+  box-shadow: 0 25px 80px rgba(240, 171, 0, 0.12);
+}
+
+@media (max-width: 640px) {
+  .cta-panel { align-items: flex-start; flex-direction: column; padding: 1.75rem; }
 }
 
 .hero-reveal {

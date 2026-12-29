@@ -24,7 +24,7 @@ export default function StructuredData({ type }: StructuredDataProps) {
           "@type": "SoftwareApplication",
           name: siteConfig.name,
           applicationCategory: "SecurityApplication",
-          operatingSystem: "iOS, Android, macOS, Windows",
+          operatingSystem: "iOS, Android, macOS, Windows, Android TV",
           offers: {
             "@type": "Offer",
             price: "0",

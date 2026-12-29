@@ -1,90 +1,166 @@
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Check, ChevronRight, ShieldCheck, Smartphone, Zap } from "lucide-react";
 
 import { siteConfig } from "@/lib/site";
 
 const steps = [
-  "Откройте Telegram-бота @fidar_vpn_bot.",
-  "Следуйте коротким подсказкам внутри бота.",
-  "Подключитесь на телефоне или компьютере.",
+  {
+    number: "01",
+    title: "Откройте бота",
+    text: "Запустите @fidar_vpn_bot — регистрация занимает несколько секунд.",
+  },
+  {
+    number: "02",
+    title: "Получите доступ",
+    text: "Активируйте бесплатный период и выберите нужный срок подписки.",
+  },
+  {
+    number: "03",
+    title: "Подключите устройства",
+    text: "Бот проведёт вас по шагам и поможет добавить VPN на нужное устройство.",
+  },
 ];
+
+const benefits = [
+  {
+    icon: ShieldCheck,
+    title: "Приватнее в сети",
+    text: "Защищённое соединение для повседневных задач, поездок и публичных сетей.",
+  },
+  {
+    icon: Zap,
+    title: "Без лимита трафика",
+    text: "Смотрите, работайте и общайтесь без подсчёта гигабайт.",
+  },
+  {
+    icon: Smartphone,
+    title: "До 5 устройств",
+    text: "Одна подписка для телефона, компьютера, планшета и телевизора.",
+  },
+];
+
+const platforms = ["iOS", "Android", "macOS", "Windows", "Android TV"];
 
 export default function HomePage() {
   return (
     <div className="relative">
-      <section className="relative overflow-hidden">
-        <div className="absolute left-1/2 top-12 h-80 w-80 -translate-x-1/2 rounded-full bg-[#f0ab00]/12 blur-3xl" />
-        <div className="absolute right-0 top-28 h-72 w-72 rounded-full bg-white/6 blur-3xl" />
-        <div className="mx-auto grid min-h-screen max-w-6xl items-center gap-12 px-5 py-12 sm:px-6 md:py-16 lg:grid-cols-[0.92fr_1.08fr] lg:px-8">
-          <div className="hero-delay relative z-10 order-2 lg:order-1">
-            <div className="relative mx-auto max-w-xl lg:mx-0">
-              <div className="absolute -inset-6 rounded-[2.8rem] bg-[#f0ab00]/10 blur-3xl" />
-              <div className="relative overflow-hidden rounded-[2.4rem] border border-[rgba(245,241,234,0.1)] bg-[#201f1d] p-3 shadow-[0_40px_100px_rgba(0,0,0,0.45)]">
-                <Image
-                  src="/image.jpg"
-                  alt="Fidar bear mark"
-                  width={1280}
-                  height={1280}
-                  priority
-                  className="h-auto w-full rounded-[1.8rem] object-cover"
-                />
+      <section className="hero relative overflow-hidden">
+        <div className="hero-grid pointer-events-none absolute inset-0" />
+        <div className="mx-auto max-w-7xl px-5 pb-20 pt-6 sm:px-6 lg:px-8 lg:pb-28">
+          <nav className="flex items-center justify-between border-b border-white/10 py-5">
+            <a href="#top" className="inline-flex items-center gap-3 text-lg font-semibold tracking-tight text-white">
+              <Image src="/logo.jpg" alt="" width={42} height={42} className="h-10 w-10 rounded-full object-cover" />
+              <span>Fid VPN</span>
+            </a>
+            <a href="#how" className="hidden text-sm text-white/60 transition hover:text-white sm:inline-flex sm:items-center sm:gap-1">
+              Как подключиться <ChevronRight className="h-4 w-4" />
+            </a>
+          </nav>
+
+          <div id="top" className="grid items-center gap-12 py-16 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20 lg:py-24">
+            <div className="hero-reveal relative z-10 max-w-xl">
+              <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#f0ab00]/30 bg-[#f0ab00]/10 px-4 py-2 text-sm text-[#ffd978]">
+                <span className="h-2 w-2 rounded-full bg-[#f0ab00] shadow-[0_0_16px_#f0ab00]" />
+                10 дней бесплатно
+              </p>
+              <h1 className="max-w-2xl text-5xl font-semibold leading-[0.94] tracking-[-0.055em] text-white sm:text-6xl lg:text-7xl">
+                Свободный интернет начинается с Fid VPN.
+              </h1>
+              <p className="mt-7 max-w-lg text-lg leading-8 text-white/65 sm:text-xl">
+                Быстрый VPN с понятным подключением через Telegram. Запустите бота, следуйте подсказкам — остальное уже настроено.
+              </p>
+              <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
+                <a
+                  href={siteConfig.telegramUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center gap-3 rounded-full bg-[#f0ab00] px-7 py-4 text-base font-semibold text-black shadow-[0_12px_40px_rgba(240,171,0,0.2)] transition hover:bg-[#ffbf2f] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ffd978]"
+                >
+                  Подключить VPN <ArrowUpRight className="h-5 w-5" />
+                </a>
+                <span className="text-sm text-white/45">Без сложных настроек</span>
               </div>
             </div>
-          </div>
 
-          <div className="hero-reveal relative z-10 order-1 lg:order-2">
-            <h1 className="max-w-3xl font-['Avenir_Next','Manrope','Segoe_UI',sans-serif] text-5xl font-semibold leading-[0.95] text-white sm:text-6xl lg:text-7xl">
-              VPN через Telegram.
-            </h1>
-            <p className="mt-6 max-w-xl text-lg leading-8 text-white/68 sm:text-xl">
-              Простой доступ без лишнего. Все подключение происходит через
-              Telegram-бота.
-            </p>
-
-            <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-              <a
-                href={siteConfig.telegramUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center justify-center gap-3 rounded-full bg-[#f0ab00] px-8 py-4 text-lg font-medium text-black transition hover:bg-[#ffbf2f] sm:px-10 sm:py-5 sm:text-xl"
-              >
-                Открыть @fidar_vpn_bot
-                <ArrowUpRight className="h-5 w-5" />
-              </a>
+            <div className="hero-delay relative z-10">
+              <div className="hero-image-glow absolute -inset-8 rounded-[3rem] blur-3xl" />
+              <div className="relative overflow-hidden rounded-[2rem] border border-white/12 bg-[#17110a] shadow-[0_40px_100px_rgba(0,0,0,0.5)]">
+                <Image
+                  src="/image.jpg"
+                  alt="Fid VPN — надёжный и приватный интернет"
+                  width={1672}
+                  height={941}
+                  priority
+                  className="h-auto w-full object-cover"
+                />
+              </div>
+              <div className="absolute -bottom-5 -left-5 hidden items-center gap-3 rounded-2xl border border-white/10 bg-[#21180d]/90 px-4 py-3 shadow-2xl backdrop-blur-md sm:flex">
+                <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#f0ab00] text-black"><Check className="h-5 w-5" /></div>
+                <div><p className="text-sm font-medium text-white">Подключение в боте</p><p className="text-xs text-white/50">iOS · Android · Desktop · TV</p></div>
+              </div>
             </div>
-
           </div>
         </div>
       </section>
 
-      <section
-        id="how"
-        className="mx-auto grid max-w-6xl gap-10 px-5 py-16 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8"
-      >
-        <div>
-          <p className="text-sm uppercase tracking-[0.3em] text-[#ffd978]/76">
-            Как подключиться
-          </p>
-          <h2 className="mt-4 text-3xl font-semibold text-white sm:text-4xl">
-            Три простых шага.
-          </h2>
-          <p className="mt-4 max-w-lg text-lg leading-8 text-white/62">
-            Остальное внутри Telegram.
-          </p>
+      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-6 lg:px-8 lg:py-28">
+        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div>
+            <p className="section-kicker">Зачем Fid VPN</p>
+            <h2 className="mt-4 max-w-xl text-3xl font-semibold tracking-tight text-white sm:text-5xl">Всё важное — без лишнего.</h2>
+          </div>
+          <p className="max-w-sm text-base leading-7 text-white/50">Один сервис для повседневной защиты, работы и доступа к привычным сайтам.</p>
         </div>
-
-        <div className="space-y-4">
-          {steps.map((step, index) => (
-            <div
-              key={step}
-              className="flex items-start gap-4 rounded-[1.75rem] border border-[rgba(245,241,234,0.08)] bg-[rgba(255,255,255,0.04)] p-5"
-            >
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f0ab00] text-sm font-semibold text-black">
-                0{index + 1}
-              </div>
-              <p className="pt-1 text-lg leading-7 text-white/72">{step}</p>
-            </div>
+        <div className="grid gap-4 md:grid-cols-3">
+          {benefits.map(({ icon: Icon, title, text }) => (
+            <article key={title} className="benefit-card group">
+              <div className="mb-12 flex h-12 w-12 items-center justify-center rounded-2xl bg-[#f0ab00]/12 text-[#f0ab00] transition group-hover:bg-[#f0ab00] group-hover:text-black"><Icon className="h-6 w-6" /></div>
+              <h3 className="text-xl font-medium text-white">{title}</h3>
+              <p className="mt-3 leading-7 text-white/50">{text}</p>
+            </article>
           ))}
+        </div>
+      </section>
+
+      <section id="how" className="border-y border-white/8 bg-white/[0.025]">
+        <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 sm:px-6 lg:grid-cols-[0.8fr_1.2fr] lg:px-8 lg:py-28">
+          <div>
+            <p className="section-kicker">Как начать</p>
+            <h2 className="mt-4 max-w-md text-3xl font-semibold tracking-tight text-white sm:text-5xl">Три шага до подключения.</h2>
+            <p className="mt-5 max-w-sm text-lg leading-8 text-white/50">Никаких длинных инструкций и ручной настройки серверов.</p>
+          </div>
+          <div className="space-y-3">
+            {steps.map((step) => (
+              <div key={step.number} className="step-row">
+                <span className="step-number">{step.number}</span>
+                <div><h3 className="text-lg font-medium text-white">{step.title}</h3><p className="mt-1 leading-7 text-white/50">{step.text}</p></div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-6 lg:px-8 lg:py-28">
+        <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+          <div>
+            <p className="section-kicker">Поддерживаемые устройства</p>
+            <h2 className="mt-4 max-w-2xl text-3xl font-semibold tracking-tight text-white sm:text-5xl">Одна подписка — ваши привычные экраны.</h2>
+            <p className="mt-5 max-w-xl text-lg leading-8 text-white/50">Подключайте до 5 устройств одновременно: от смартфона до домашнего телевизора.</p>
+            <div className="mt-8 flex flex-wrap gap-2">
+              {platforms.map((platform) => <span key={platform} className="platform-pill">{platform}</span>)}
+            </div>
+          </div>
+          <div className="relative mx-auto w-full max-w-sm">
+            <div className="absolute inset-0 rounded-full bg-[#f0ab00]/15 blur-3xl" />
+            <Image src="/logo.jpg" alt="Fid VPN" width={1280} height={1280} className="relative rounded-[2.5rem] border border-white/10 shadow-[0_30px_90px_rgba(0,0,0,0.45)]" />
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-5 pb-20 sm:px-6 lg:px-8 lg:pb-28">
+        <div className="cta-panel">
+          <div><p className="section-kicker text-[#ffd978]">Попробуйте бесплатно</p><h2 className="mt-4 max-w-2xl text-3xl font-semibold tracking-tight text-white sm:text-5xl">Ваш интернет. Ваши правила.</h2></div>
+          <a href={siteConfig.telegramUrl} target="_blank" rel="noreferrer" className="inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-white px-7 py-4 font-semibold text-black transition hover:bg-[#ffd978]">Открыть бота <ArrowUpRight className="h-5 w-5" /></a>
         </div>
       </section>
     </div>

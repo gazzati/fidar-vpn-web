@@ -29,7 +29,7 @@ export const metadata: Metadata = {
         url: "/image.jpg",
         width: 1280,
         height: 1280,
-        alt: `${siteConfig.name} bear mark`,
+        alt: `${siteConfig.name} — надёжный и приватный интернет`,
       },
     ],
   },
