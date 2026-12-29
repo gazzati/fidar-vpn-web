@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Fidar VPN",
+  name: "Fid VPN",
   domain: "https://fidar-y.com",
   telegramHandle: "@fidar_vpn_bot",
   telegramUrl: "https://t.me/fidar_vpn_bot",
@@ -7,10 +7,10 @@ export const siteConfig = {
     "Простой VPN-сервис с подключением через Telegram-бот. Минимум действий, стабильный доступ и спокойный интерфейс без лишнего.",
   keywords: [
     "VPN",
-    "Fidar VPN",
+    "Fid VPN",
     "vpn telegram",
     "vpn bot",
-    "fidar vpn bot",
+    "Fid VPN",
     "безопасный интернет",
     "подключение vpn",
   ],
