@@ -21,7 +21,7 @@ export default function LegalPage({
   sections: LegalSection[];
 }) {
   return (
-    <article className="mx-auto max-w-4xl px-5 pb-20 pt-8 sm:px-6 lg:px-8">
+    <article className="mx-auto max-w-4xl px-0 pb-20 pt-8">
       <Link href="/" className="inline-flex items-center gap-2 text-sm text-white/55 transition hover:text-white">
         <ArrowLeft className="h-4 w-4" /> На главную
       </Link>
